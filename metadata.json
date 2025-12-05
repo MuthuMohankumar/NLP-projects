@@ -1,0 +1,7 @@
+{
+  "name": "Speech data collector",
+  "description": "A remote speech data collection platform for diverse languages and accents. Supports Tamil, Hindi, and more with integrated quality checks and AI-generated prompts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
